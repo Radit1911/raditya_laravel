@@ -1,0 +1,26 @@
+<?php
+
+return [
+    'search' => 'Search...',
+    'filter' => 'Filter',
+    'all' => 'All',
+    'actions' => 'Actions',
+    'loading' => 'Loading...',
+    'no_data' => 'No data',
+    'save' => 'Save',
+    'cancel' => 'Cancel',
+    'close' => 'Close',
+    'confirm' => 'Confirm',
+    'yes' => 'Yes',
+    'no' => 'No',
+    'total' => 'Total',
+    'showing' => 'Showing :from - :to of :total',
+    'previous' => 'Previous',
+    'next' => 'Next',
+    'no_results' => 'No results found',
+    'required' => 'Required',
+    'theme_dark' => 'Dark Mode',
+    'theme_light' => 'Light Mode',
+    'language' => 'Language',
+    'view_only' => 'You have read-only access',
+];

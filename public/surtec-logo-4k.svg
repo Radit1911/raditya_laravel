@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="2160" viewBox="0 60 474 267" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">PT Surtec Kariya Indonesia</title>
+  <desc id="desc">Logo Surtec Kariya berwarna biru dan hijau</desc>
+  <defs>
+    <linearGradient id="blue" x1="168" y1="88" x2="270" y2="230" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1765ef"/>
+      <stop offset=".42" stop-color="#0b55e6"/>
+      <stop offset="1" stop-color="#0640ba"/>
+    </linearGradient>
+    <linearGradient id="green" x1="171" y1="89" x2="201" y2="145" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#b8ff69"/>
+      <stop offset=".52" stop-color="#55ed37"/>
+      <stop offset="1" stop-color="#23ce35"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="170" y1="93" x2="205" y2="216" gradientUnits="userSpaceOnUse">
+      <stop stop-color="white" stop-opacity=".92"/>
+      <stop offset="1" stop-color="white" stop-opacity=".08"/>
+    </linearGradient>
+  </defs>
+  <g>
+    <path d="M163 88h72l13 142h-85V88Z" fill="url(#blue)"/>
+    <path d="M248 88h61v142h-48L248 88Z" fill="url(#blue)"/>
+    <path d="M165 89h65l-31 59-34-59Z" fill="url(#green)"/>
+    <path d="M250 89h57l-28 59-29-59Z" fill="url(#green)"/>
+    <path d="M176 97h43l-22 42-21-42Zm85 0h39l-20 42-19-42Z" fill="#f5f7f8"/>
+    <path d="m165 91 72 136m14-136 56 136" stroke="#e5efff" stroke-opacity=".78" stroke-width="3"/>
+    <path d="m170 96 43 83m85-83 34 83" stroke="url(#shine)" stroke-width="5" stroke-linecap="round"/>
+    <path d="M168 90h61m23 0h52" stroke="#d8ffc8" stroke-opacity=".82" stroke-width="2"/>
+  </g>
+  <text x="237" y="283" fill="#55565a" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="500" letter-spacing=".3" text-anchor="middle">SURTECKARIYA</text>
+</svg>

@@ -1,0 +1,26 @@
+<?php
+
+return [
+    'search' => 'Cari...',
+    'filter' => 'Filter',
+    'all' => 'Semua',
+    'actions' => 'Aksi',
+    'loading' => 'Memuat...',
+    'no_data' => 'Tidak ada data',
+    'save' => 'Simpan',
+    'cancel' => 'Batal',
+    'close' => 'Tutup',
+    'confirm' => 'Konfirmasi',
+    'yes' => 'Ya',
+    'no' => 'Tidak',
+    'total' => 'Total',
+    'showing' => 'Menampilkan :from - :to dari :total',
+    'previous' => 'Sebelumnya',
+    'next' => 'Berikutnya',
+    'no_results' => 'Tidak ada hasil ditemukan',
+    'required' => 'Wajib diisi',
+    'theme_dark' => 'Mode Gelap',
+    'theme_light' => 'Mode Terang',
+    'language' => 'Bahasa',
+    'view_only' => 'Anda memiliki akses baca saja',
+];
