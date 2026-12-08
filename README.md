@@ -21,6 +21,16 @@ Laravel is a web application framework with expressive, elegant syntax. We belie
 
 Laravel is accessible, powerful, and provides tools required for large, robust applications.
 
+## Laragon MySQL Setup
+
+The application uses the Laragon MySQL database `db_surtec_panacipta`. Configure `.env` with `DB_CONNECTION=mysql`, `DB_HOST=127.0.0.1`, `DB_PORT=3306`, `DB_DATABASE=db_surtec_panacipta`, and the MySQL username/password for your Laragon installation. Create that database in Laragon/phpMyAdmin, then run:
+
+```bash
+php artisan migrate
+```
+
+Do not run `migrate:fresh` against a database containing application data.
+
 ## Admin Account Provisioning
 
 Public registration creates User accounts only. Create administrator accounts from the trusted server console:
@@ -30,6 +40,16 @@ php artisan app:create-admin
 ```
 
 The command prompts for the admin's name, email, and a confirmed password (at least 12 characters with uppercase, lowercase, a number, and a symbol). Do not share admin credentials or commit them to source control. Database seeding does not create demo accounts.
+
+## Demo Data
+
+To populate the application with clearly labeled sample suppliers, materials, transactions, NG notifications, and weekly reports, run:
+
+```bash
+php artisan db:seed --class=DemoDataSeeder
+```
+
+The demo seeder is safe to run more than once. It adds records with `DEMO-` identifiers and does not delete or overwrite existing records. It does not create demo user accounts.
 
 ## Learning Laravel
 
